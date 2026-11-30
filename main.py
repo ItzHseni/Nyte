@@ -1,11 +1,12 @@
 import discord
 import dotenv
 import os
+from subclass import Nyte
 
 dotenv.load_dotenv('secrets.env')
 bot_token = str(os.getenv("DISCORD_TOKEN"))
 
-bot = discord.Bot()
+bot = Nyte()
 
 cogs_list = [
     'truthdare',
