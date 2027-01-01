@@ -6,10 +6,12 @@ from subclass import Nyte
 dotenv.load_dotenv('secrets.env')
 bot_token = str(os.getenv("DISCORD_TOKEN"))
 
-bot = Nyte()
+bot = Nyte(debug_guilds=[1541756557497340069, 1404424481535033454])
 
 cogs_list = [
     'truthdare',
+    'moderation',
+    'configuration'
 ]
 
 for cog in cogs_list:
